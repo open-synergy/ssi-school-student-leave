@@ -21,7 +21,7 @@ Available addons
 ----------------
 addon | version | maintainers | summary
 --- | --- | --- | ---
-[ssi_school_student_leave](ssi_school_student_leave/) | 14.0.1.1.3 |  | School Student Leave
+[ssi_school_student_leave](ssi_school_student_leave/) | 14.0.1.1.4 |  | School Student Leave
 [ssi_school_student_leave_operating_unit](ssi_school_student_leave_operating_unit/) | 14.0.1.0.1 |  | School Student Leave - Operating Unit
 
 [//]: # (end addons)
