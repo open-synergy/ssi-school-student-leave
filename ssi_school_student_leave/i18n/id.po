@@ -6,15 +6,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 14.0\n"
 "Report-Msgid-Bugs-To: \n"
+"PO-Revision-Date: 2026-12-18 09:38+0000\n"
 "Last-Translator: \"Claude (MCP Weblate)\" <claude-tutur@tutur.undagi.io>\n"
-"Language-Team: Indonesian <https://tutur.undagi.io/projects/ssi-school-"
+"Language-Team: Indonesian <http://tutur.undagi.io/projects/ssi-school-"
 "student-leave-14/ssi_school_student_leave/id/>\n"
+"Language: id\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Language: id\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"PO-Revision-Date: 2026-12-18 09:38+0000\n"
 "X-Generator: Weblate 2026.12.2\n"
 
 #. module: ssi_school_student_leave
@@ -351,6 +351,13 @@ msgid "Font awesome icon e.g. fa-tasks"
 msgstr "Ikon Font Awesome, misalnya fa-tasks"
 
 #. module: ssi_school_student_leave
+#: model:ir.model.fields,help:ssi_school_student_leave.field_school_student_leave__note
+msgid ""
+"Free-form note attached to the document, used for any additional remarks or "
+"information related to the transaction."
+msgstr ""
+
+#. module: ssi_school_student_leave
 #: model_terms:ir.ui.view,arch_db:ssi_school_student_leave.school_student_leave_view_search
 msgid "Group By"
 msgstr "Kelompokkan Berdasarkan"
@@ -493,6 +500,16 @@ msgid "Number of unread messages"
 msgstr "Jumlah pesan yang belum dibaca"
 
 #. module: ssi_school_student_leave
+#: model:ir.model.fields,help:ssi_school_student_leave.field_school_student_leave__company_partner_id
+msgid ""
+"Partner (res.partner) linked to the document's company\n"
+"\n"
+"* Automatically follows 'company_id.partner_id'.\n"
+"* Used for reporting/printing documents that require the company-level\n"
+"  partner instead of the responsible user's partner."
+msgstr ""
+
+#. module: ssi_school_student_leave
 #: model:ir.model.fields,field_description:ssi_school_student_leave.field_school_student_leave__policy_template_id
 msgid "Policy Template"
 msgstr "Templat Kebijakan"
@@ -538,7 +555,8 @@ msgid ""
 msgstr ""
 "Kebijakan mulai ulang persetujuan\n"
 "\n"
-"* Jika aktif, pengguna dapat melihat dan menekan tombol 'Mulai Ulang Persetujuan'"
+"* Jika aktif, pengguna dapat melihat dan menekan tombol 'Mulai Ulang "
+"Persetujuan'"
 
 #. module: ssi_school_student_leave
 #: model:ir.model.fields,help:ssi_school_student_leave.field_school_student_leave__restart_ok
@@ -611,14 +629,17 @@ msgstr "Tanggal dokumen cuti dibuat."
 #: model:ir.model.fields,help:ssi_school_student_leave.field_school_student_leave__expected_return_date
 msgid ""
 "The date the student is expected to return from leave and resume enrollment."
-msgstr "Tanggal siswa diperkirakan kembali dari cuti dan melanjutkan pendaftaran."
+msgstr ""
+"Tanggal siswa diperkirakan kembali dari cuti dan melanjutkan pendaftaran."
 
 #. module: ssi_school_student_leave
 #: model:ir.model.fields,help:ssi_school_student_leave.field_school_student_leave__academic_term_id
 msgid ""
 "The single academic term during which the student is on leave. The leave is "
 "only valid for this term."
-msgstr "Satu periode akademik tempat siswa bercuti. Cuti hanya berlaku untuk periode ini."
+msgstr ""
+"Satu periode akademik tempat siswa bercuti. Cuti hanya berlaku untuk periode "
+"ini."
 
 #. module: ssi_school_student_leave
 #: model:ir.model.fields,help:ssi_school_student_leave.field_school_student_leave__student_id
@@ -630,7 +651,9 @@ msgstr "Siswa yang mengajukan cuti."
 msgid ""
 "The student's currently active (open) enrollment, shown for reference when "
 "granting the leave."
-msgstr "Pendaftaran siswa yang saat ini aktif (terbuka), ditampilkan sebagai acuan saat memberikan cuti."
+msgstr ""
+"Pendaftaran siswa yang saat ini aktif (terbuka), ditampilkan sebagai acuan "
+"saat memberikan cuti."
 
 #. module: ssi_school_student_leave
 #: model:ir.model.fields,help:ssi_school_student_leave.field_school_student_leave__name
@@ -641,16 +664,19 @@ msgid ""
 "* Leave '/' to automatically generate number\n"
 "* Change '/' into any number/identifier to manually assign number.\n"
 "  Manual number assignment can be done in 'Draft' state\n"
-"  Only user with 'Can Manualy Assign Number' policy can manually assign number.\n"
+"  Only user with 'Can Manualy Assign Number' policy can manually assign "
+"number.\n"
 "* Transaction with number other than '/' can not be deleted."
 msgstr ""
 "Nomor transaksi/dokumen\n"
 "\n"
 "* Pengenal unik transaksi\n"
 "* Biarkan '/' untuk menghasilkan nomor secara otomatis\n"
-"* Ubah '/' menjadi nomor/pengenal apa pun untuk menetapkan nomor secara manual.\n"
+"* Ubah '/' menjadi nomor/pengenal apa pun untuk menetapkan nomor secara "
+"manual.\n"
 "  Penetapan nomor manual dapat dilakukan dalam status 'Draf'\n"
-"  Hanya pengguna dengan kebijakan 'Dapat Memasukkan Nomor Dokumen Manual' yang dapat menetapkan nomor secara manual.\n"
+"  Hanya pengguna dengan kebijakan 'Dapat Memasukkan Nomor Dokumen Manual' "
+"yang dapat menetapkan nomor secara manual.\n"
 "* Transaksi dengan nomor selain '/' tidak dapat dihapus."
 
 #. module: ssi_school_student_leave
@@ -697,7 +723,8 @@ msgid ""
 msgstr ""
 "Pengguna yang bertanggung jawab memeriksa dokumen\n"
 "\n"
-"* Kecuali dikonfigurasi untuk menyetujui, pemeriksa tidak sama dengan penyetuju"
+"* Kecuali dikonfigurasi untuk menyetujui, pemeriksa tidak sama dengan "
+"penyetuju"
 
 #. module: ssi_school_student_leave
 #: model:ir.model.fields,help:ssi_school_student_leave.field_school_student_leave__active_approver_user_ids
@@ -723,3 +750,13 @@ msgstr "Pesan Situs Web"
 #: model:ir.model.fields,help:ssi_school_student_leave.field_school_student_leave__website_message_ids
 msgid "Website communication history"
 msgstr "Riwayat komunikasi situs web"
+
+#. module: ssi_school_student_leave
+#: model:ir.model.fields,help:ssi_school_student_leave.field_school_student_leave__state
+msgid ""
+"Workflow status of the document\n"
+"\n"
+"* 'draft' is the only base state provided by this mixin.\n"
+"* Other states (e.g. confirmed, done, cancel) are added by derivative mixin\n"
+"  modules (such as confirm/done/cancel mixins) via 'selection_add'."
+msgstr ""
