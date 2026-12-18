@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 14.0\n"
 "Report-Msgid-Bugs-To: \n"
-"PO-Revision-Date: 2026-12-18 10:29+0000\n"
+"PO-Revision-Date: 2026-12-18 13:37+0000\n"
 "Last-Translator: \"Claude (MCP Weblate)\" <claude-tutur@tutur.undagi.io>\n"
 "Language-Team: Indonesian <https://tutur.undagi.io/projects/ssi-school-"
 "student-leave-14/ssi_school_student_leave/id/>\n"
@@ -89,7 +89,7 @@ msgstr ""
 "ID Basis Data: %s\n"
 "Masalah: Siswa '%s' saat ini tidak sedang cuti\n"
 "Solusi: Tindakan ini hanya berlaku ketika siswa\n"
-"berstatus on_leave\n"
+"berstatus cuti\n"
 
 #. module: ssi_school_student_leave
 #: model:ir.model.fields,field_description:ssi_school_student_leave.field_school_student_leave__name
