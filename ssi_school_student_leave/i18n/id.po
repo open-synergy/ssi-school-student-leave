@@ -14,7 +14,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Language: id\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"PO-Revision-Date: 2026-12-18 09:09+0000\n"
+"PO-Revision-Date: 2026-12-18 09:38+0000\n"
 "X-Generator: Weblate 2026.12.2\n"
 
 #. module: ssi_school_student_leave
@@ -88,8 +88,8 @@ msgstr ""
 "Konteks: Mengembalikan siswa dari cuti\n"
 "ID Basis Data: %s\n"
 "Masalah: Siswa '%s' saat ini tidak sedang cuti\n"
-"Solusi: Tindakan ini hanya berlaku ketika siswa berstatus\n"
-"on_leave\n"
+"Solusi: Tindakan ini hanya berlaku ketika siswa\n"
+"berstatus on_leave\n"
 
 #. module: ssi_school_student_leave
 #: model:ir.model.fields,field_description:ssi_school_student_leave.field_school_student_leave__name
