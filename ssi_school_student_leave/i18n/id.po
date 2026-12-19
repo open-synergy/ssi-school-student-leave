@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 14.0\n"
 "Report-Msgid-Bugs-To: \n"
-"PO-Revision-Date: 2026-12-18 13:37+0000\n"
+"PO-Revision-Date: 2026-12-19 04:08+0000\n"
 "Last-Translator: \"Claude (MCP Weblate)\" <claude-tutur@tutur.undagi.io>\n"
 "Language-Team: Indonesian <https://tutur.undagi.io/projects/ssi-school-"
 "student-leave-14/ssi_school_student_leave/id/>\n"
@@ -484,7 +484,7 @@ msgstr "Jumlah Tindakan"
 #. module: ssi_school_student_leave
 #: model:ir.model.fields,field_description:ssi_school_student_leave.field_school_student_leave__message_has_error_counter
 msgid "Number of errors"
-msgstr "Jumlah galat"
+msgstr "Jumlah kesalahan"
 
 #. module: ssi_school_student_leave
 #: model:ir.model.fields,help:ssi_school_student_leave.field_school_student_leave__message_needaction_counter
